@@ -217,6 +217,7 @@ The site lives at **<https://hieudoanm.github.io/design.system.design>** because
 Contributions, corrections and new problems are welcome. To propose a change, open an issue or a pull request in this repository.
 
 - [AGENTS.md](AGENTS.md) — the technical reference: layout, routes, content model, tokens and conventions
+- [CONTRIBUTING.md](CONTRIBUTING.md) — contribution workflow and conventions
 - [Code of Conduct](.github/CODE_OF_CONDUCT.md) — the standards this project expects
 - [Issue tracker](https://github.com/hieudoanm/design.system.design/issues) — bugs, corrections and proposals
 

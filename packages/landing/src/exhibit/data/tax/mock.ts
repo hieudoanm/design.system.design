@@ -4,7 +4,7 @@ export const MOCK_USERS: User[] = [
   {
     id: 'user-1',
     name: 'Hieu Doan',
-    email: 'hieumdoan@gmail.com',
+    email: 'hieu.doan.professional@gmail.com',
     role: 'admin',
     companyId: 'company-1',
   },

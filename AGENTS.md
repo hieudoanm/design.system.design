@@ -6,7 +6,7 @@
 - Paths in the guides are relative to `packages/landing/` unless they say otherwise.
 - Every file is kept under ~200 lines.
 
-## Read this first
+## Overview
 
 - A static Next.js site with two independent subjects that share a word:
   - **Design System** — how to build a design system.
@@ -18,7 +18,7 @@
 - `src/exhibit/` is vendored from the Exhibit app and the boilerplate component kit — do not reformat it; `exhibit.css` maps its DaisyUI classes onto site tokens under the `.exhibit` scope.
 - `pnpm build` and `pnpm test` must pass before a change is done.
 
-## Guides
+## Docs index (`docs/agents/`)
 
 | No  | File                                                | Covers                                                       |
 | --- | --------------------------------------------------- | ------------------------------------------------------------ |
@@ -31,7 +31,7 @@
 | 07  | [deployment.md](./docs/agents/07-deployment.md)     | GitHub Pages, base path, custom domains                      |
 | 08  | [gotchas.md](./docs/agents/08-gotchas.md)           | Traps: params, exports, base path, scripts, coverage         |
 
-## Quick commands
+## Commands
 
 ```bash
 pnpm dev         # http://localhost:3000/design.system.design
@@ -44,7 +44,7 @@ pnpm build       # lint + format check, then next build -> out/
 pnpm start       # serve out/
 ```
 
-## Non-negotiables
+## Conventions
 
 - **Bullet points, not paragraphs.** Every rule is a bullet, and every sentence is short.
 - **Server components by default.** A new client component needs a reason.
@@ -54,3 +54,7 @@ pnpm start       # serve out/
 - **Colour comes from a token.** Never hard-code a hex value in a component.
 - **Do not reformat files wholesale as part of an unrelated change.**
 - **Keep diffs to what you touched.**
+
+## Validation
+
+`pnpm build` and `pnpm test` must pass before a change is done.

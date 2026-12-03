@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <rect width="1200" height="630" fill="#f8fafc"/>
   <g transform="translate(80 195) scale(0.2857)">
-  <rect width="420" height="420" fill="#1f4fd8" rx="72"/>
-  <g transform="translate(84.00 84.00) scale(0.4922)" fill="#ffffff">
+  <rect width="420" height="420" fill="#6FA8F5" rx="72"/>
+  <g transform="translate(84.00 84.00) scale(0.4922)" fill="#E6E8ED">
     <path d="M0 32C0 14.3 14.3 0 32 0L160 0c17.7 0 32 14.3 32 32l0 384c0 53-43 96-96 96s-96-43-96-96L0 32zM223.6 425.9c.3-3.3 .4-6.6 .4-9.9l0-262 75.4-75.4c12.5-12.5 32.8-12.5 45.3 0l90.5 90.5c12.5 12.5 12.5 32.8 0 45.3L223.6 425.9zM182.8 512l192-192L480 320c17.7 0 32 14.3 32 32l0 128c0 17.7-14.3 32-32 32l-297.2 0zM128 64L64 64l0 64 64 0 0-64zM64 192l0 64 64 0 0-64-64 0zM96 440a24 24 0 1 0 0-48 24 24 0 1 0 0 48z"/>
   </g>
 </g>
@@ -10,5 +10,5 @@
   <text x="242" y="335" font-family="Inter, Helvetica, Arial, sans-serif" font-size="32" fill="#4b5563">Design systems and system design, side by side.</text>
   <rect x="80" y="410" width="1040" height="2" fill="#e5e7eb"/>
   <text x="82" y="470" font-family="ui-monospace, Menlo, monospace" font-size="26" fill="#6b7280">static site · references</text>
-  <text x="82" y="520" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#1f4fd8">hieudoanm.github.io/design.system.design/</text>
+  <text x="82" y="520" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#6FA8F5">hieudoanm.github.io/design.system.design/</text>
 </svg>

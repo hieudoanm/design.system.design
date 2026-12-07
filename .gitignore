@@ -12,3 +12,6 @@ next-env.d.ts
 .turbo
 .tracers-cache/
 .tracers/cache/
+
+# tracers
+.tracers/cache/

@@ -27,7 +27,8 @@
     "e2e:video": "playwright test && node scripts/ts/generate-assets.mts",
     "typecheck": "tsc --noEmit",
     "prepare": "husky || true",
-    "mcp": "node scripts/ts/mcp-server.mts"
+    "mcp": "node scripts/ts/mcp-server.mts",
+    "e2e:screenshots": "node e2e/screenshots.mjs"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "5.3.2",

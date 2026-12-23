@@ -7,3 +7,8 @@ allowBuilds:
   unrs-resolver: false
   # Downloads the ffmpeg binary that turns the Playwright recordings into MP4s.
   ffmpeg-static: true
+
+overrides:
+  # @tailwindcss/typography pins postcss-selector-parser@6.0.10 exactly;
+  # force the security-patched 6.1.x line.
+  postcss-selector-parser: 6.1.6

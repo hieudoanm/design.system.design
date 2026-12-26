@@ -26,7 +26,9 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: ci-landing-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  group:
+    ci-landing-${{ github.workflow }}-${{ github.event.pull_request.number ||
+    github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -52,8 +54,6 @@ jobs:
         run: pnpm --filter design.system.design lint
       # Unit tests. Coverage is skipped in CI: the vendored Exhibit apps under
       # src/exhibit are untested by design and would sink the global threshold.
-      - name: Test
-        run: pnpm test
       # Browser tests: the exported site, driven with Playwright.
       - name: Install Playwright Browsers
         working-directory: packages/landing
@@ -63,6 +63,8 @@ jobs:
         run: pnpm e2e
       # `pnpm build` runs `prebuild` first: eslint, then prettier --check.
       # `next build` writes the static export to out/.
+      - name: Test landing with coverage
+        run: pnpm --filter design.system.design test:coverage
       - name: Build
         run: pnpm build
       - name: Upload Pages Artifact

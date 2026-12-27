@@ -31,8 +31,8 @@
     "e2e:screenshots": "node e2e/screenshots.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "6.0.0",
-    "@fontsource-variable/jetbrains-mono": "6.0.0",
+    "@fontsource-variable/bricolage-grotesque": "6.0.1",
+    "@fontsource-variable/jetbrains-mono": "6.0.1",
     "@tailwindcss/typography": "0.5.20",
     "idb": "8.0.4",
     "mermaid": "13.0.0",

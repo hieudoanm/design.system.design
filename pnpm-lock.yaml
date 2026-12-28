@@ -215,8 +215,8 @@ importers:
   packages/landing:
     dependencies:
       '@fontsource-variable/bricolage-grotesque':
-        specifier: 6.0.1
-        version: 6.0.1
+        specifier: 6.0.2
+        version: 6.0.2
       '@fontsource-variable/jetbrains-mono':
         specifier: 6.0.1
         version: 6.0.1
@@ -575,8 +575,8 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@fontsource-variable/bricolage-grotesque@6.0.1':
-    resolution: {integrity: sha512-329Nr6FZzTYvsL07LhjmZIGAgT+ep3sDwHl1OAIyYPZ8HN7SAWDSIJili++NNrrNRYxFGKhnTHHq5lbvlOvYRA==}
+  '@fontsource-variable/bricolage-grotesque@6.0.2':
+    resolution: {integrity: sha512-anH/jB2zlIkEzkBE07wU9T3EwfdQudh3GYjXM2DByU2auQXc/zYytE9rl4rl8hiA/tp060EgmiDY1SodbKJQDg==}
 
   '@fontsource-variable/jetbrains-mono@6.0.1':
     resolution: {integrity: sha512-pEUszzkFWBr/FrxImOcZTdfCiTFD1iZZzgQUfz78UpTJdCBpvJvixxseHjzBzlwPRW31JtKlJ8xT7jCurnUqOg==}
@@ -4319,7 +4319,7 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@fontsource-variable/bricolage-grotesque@6.0.1': {}
+  '@fontsource-variable/bricolage-grotesque@6.0.2': {}
 
   '@fontsource-variable/jetbrains-mono@6.0.1': {}
 

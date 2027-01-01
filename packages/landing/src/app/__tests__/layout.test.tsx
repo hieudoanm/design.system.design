@@ -19,7 +19,7 @@ describe('RootLayout', () => {
     const html = markup();
     expect(html).toContain('Page body');
     expect(html).toContain('aria-label="Primary"');
-    expect(html).toContain('design.system.design.');
+    expect(html).toContain('@design.system.design/landing.');
   });
 
   it('declares the language', () => {
@@ -43,8 +43,8 @@ describe('RootLayout', () => {
 describe('metadata', () => {
   it('titles every page after the site', () => {
     expect(metadata.title).toEqual({
-      default: 'design.system.design',
-      template: '%s | design.system.design',
+      default: '@design.system.design/landing',
+      template: '%s | @design.system.design/landing',
     });
   });
 
@@ -66,7 +66,7 @@ describe('metadata', () => {
         url: '/images/og.png',
         width: 1200,
         height: 630,
-        alt: 'Design system. System design. — design.system.design',
+        alt: 'Design system. System design. — @design.system.design/landing',
       },
     ]);
     expect(metadata.twitter?.images).toEqual(['/images/og.png']);

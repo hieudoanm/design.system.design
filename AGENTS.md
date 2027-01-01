@@ -3,7 +3,8 @@
 - Technical reference for working in this repository.
 - The README explains what the site is.
 - This file is the index; each area has its own file under `docs/agents/`.
-- Paths in the guides are relative to `packages/landing/` unless they say otherwise.
+- Paths in the guides are relative to `packages/landing/` unless they say
+  otherwise.
 - Every file is kept under ~200 lines.
 
 ## Overview
@@ -13,9 +14,14 @@
   - **System Design** — system design interview problems.
 - Every route is prerendered into `out/`.
 - There is no backend, no database and no client data fetching.
-- `packages/landing/src/components/organisms/Navbar.tsx` owns all navigation state.
-- Everything is a static server component except the client islands: the navbar, `Hero`, `AnimatedCard`, `IndexCard`, `TopicsTemplate`, `Qa`, `Diagram`, `ThemeToggle`, `Init`, the two error boundaries and the ten Exhibit demos.
-- `src/exhibit/` is vendored from the Exhibit app and the boilerplate component kit — do not reformat it; `exhibit.css` maps its DaisyUI classes onto site tokens under the `.exhibit` scope.
+- `packages/landing/src/components/organisms/Navbar.tsx` owns all navigation
+  state.
+- Everything is a static server component except the client islands: the navbar,
+  `Hero`, `AnimatedCard`, `IndexCard`, `TopicsTemplate`, `Qa`, `Diagram`,
+  `ThemeToggle`, `Init`, the two error boundaries and the ten Exhibit demos.
+- `src/exhibit/` is vendored from the Exhibit app and the boilerplate component
+  kit — do not reformat it; `exhibit.css` maps its DaisyUI classes onto site
+  tokens under the `.exhibit` scope.
 - `pnpm build` and `pnpm test` must pass before a change is done.
 
 ## Docs index (`docs/agents/`)
@@ -34,7 +40,7 @@
 ## Commands
 
 ```bash
-pnpm dev         # http://localhost:3000/design.system.design
+pnpm dev         # http://localhost:3000/@design.system.design/landing
 pnpm typecheck   # tsc --noEmit
 pnpm lint         # eslint, no fix
 pnpm test        # vitest, one run
@@ -46,11 +52,14 @@ pnpm start       # serve out/
 
 ## Conventions
 
-- **Bullet points, not paragraphs.** Every rule is a bullet, and every sentence is short.
+- **Bullet points, not paragraphs.** Every rule is a bullet, and every sentence
+  is short.
 - **Server components by default.** A new client component needs a reason.
 - **Components are `FC`, pages are `NextPage`.**
-- **Content stays in `src/content`.** Components never import from each other to reach data.
-- **Tailwind utilities, not CSS files.** Only tokens and the two shared classes live in `globals.css`.
+- **Content stays in `src/content`.** Components never import from each other to
+  reach data.
+- **Tailwind utilities, not CSS files.** Only tokens and the two shared classes
+  live in `globals.css`.
 - **Colour comes from a token.** Never hard-code a hex value in a component.
 - **Do not reformat files wholesale as part of an unrelated change.**
 - **Keep diffs to what you touched.**

@@ -1,6 +1,6 @@
 /**
  * The site is published as a GitHub Pages project page, so it is served from
- * `hieudoanm.github.io/design.system.design` and every root relative path
+ * `hieudoanm.github.io/@design.system.design/landing` and every root relative path
  * needs that prefix.
  *
  * `next/link` adds the base path on its own. A plain `<a>` does not, so those

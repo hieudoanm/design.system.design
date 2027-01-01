@@ -1,5 +1,5 @@
 {
-  "name": "design.system.design",
+  "name": "@@design.system.design/landing/landing",
   "version": "0.0.1",
   "description": "Design System Design is a comprehensive design system that provides a set of reusable components, guidelines, and best practices for creating consistent and visually appealing user interfaces. It aims to streamline the design and development process by offering a unified approach to design across different platforms and devices.",
   "private": true,

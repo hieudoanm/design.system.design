@@ -1,7 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
 
 const port = Number(process.env.PORT ?? 3000);
-const basePath = '/design.system.design';
+const basePath = '/@design.system.design/landing';
 
 export default defineConfig({
   testDir: './e2e',

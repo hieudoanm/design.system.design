@@ -1,5 +1,5 @@
 /**
- * MCP server over stdio JSON-RPC for design.system.design.
+ * MCP server over stdio JSON-RPC for @design.system.design/landing.
  *
  * Exposes the site's content corpus — the markdown documents under
  * `src/content/md/` and the TypeScript content modules under
@@ -224,7 +224,7 @@ function callTool(name: string, args: Record<string, unknown>): unknown {
         return acc;
       }, {});
       return textResult({
-        name: 'design.system.design',
+        name: '@design.system.design/landing',
         origin: siteConfig.origin,
         basePath: siteConfig.basePath,
         sections: bySection,

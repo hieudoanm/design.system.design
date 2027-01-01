@@ -15,7 +15,7 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   output: 'export',
   trailingSlash: true,
-  // GitHub Pages project site lives under /design.system.design/
+  // GitHub Pages project site lives under /@design.system.design/landing/
   basePath: site.basePath,
   assetPrefix: NODE_ENV === 'production' ? site.basePath : '',
   env: {

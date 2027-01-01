@@ -24,7 +24,7 @@
     "typecheck": "turbo run typecheck",
     "format": "turbo run format",
     "prepare": "husky || true",
-    "mcp": "pnpm --filter design.system.design mcp"
+    "mcp": "pnpm --filter @design.system.design/landing mcp"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",

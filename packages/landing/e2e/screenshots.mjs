@@ -2,7 +2,7 @@
  * E2E screenshot capture — renders the static export (out/) in headless
  * Chromium and saves one 16:9 PNG per page into ../screenshots/.
  *
- * The production build lives under the `/@design.system.design/landing` basePath, so this script
+ * The production build lives under the `/design.system.design` basePath, so this script
  * serves `out/` with that prefix stripped — same URLs GitHub Pages uses.
  *
  * Usage: pnpm e2e:screenshots   (run `pnpm build` first if out/ is stale)
@@ -35,7 +35,7 @@ const ROOT = fileURLToPath(new URL('..', import.meta.url)); // packages/landing/
 const OUT_DIR = join(ROOT, 'out');
 const SHOTS_DIR = join(ROOT, 'screenshots');
 const LIGHT_THEME = 'light';
-const BASE_PATH = '/@design.system.design/landing';
+const BASE_PATH = '/design.system.design';
 
 const PAGES = [
   { path: '/', name: 'home' },

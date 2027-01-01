@@ -35,8 +35,8 @@ export const metadata: Metadata = {
   // the base stays on the origin and the paths carry the prefix themselves.
   metadataBase: new URL(siteOrigin),
   title: {
-    default: '@design.system.design/landing',
-    template: '%s | @design.system.design/landing',
+    default: 'design.system.design',
+    template: '%s | design.system.design',
   },
   description: SITE_DESCRIPTION,
   keywords: [
@@ -48,11 +48,9 @@ export const metadata: Metadata = {
     'component library',
     'software architecture',
   ],
-  authors: [
-    { name: 'hieudoan', url: 'https://github.com/hieudoanm/@design.system.design/landing' },
-  ],
+  authors: [{ name: 'hieudoan', url: 'https://github.com/hieudoanm/design.system.design' }],
   category: 'education',
-  applicationName: '@design.system.design/landing',
+  applicationName: 'design.system.design',
   manifest: withBasePath('/manifest.json'),
   alternates: { canonical: withBasePath('/') },
   icons: {
@@ -66,7 +64,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en',
     url: withBasePath('/'),
-    siteName: '@design.system.design/landing',
+    siteName: 'design.system.design',
     title: 'Design system. System design.',
     description: SITE_DESCRIPTION,
     images: [
@@ -74,7 +72,7 @@ export const metadata: Metadata = {
         url: withBasePath('/images/og.png'),
         width: 1200,
         height: 630,
-        alt: 'Design system. System design. — @design.system.design/landing',
+        alt: 'Design system. System design. — design.system.design',
       },
     ],
   },
@@ -96,15 +94,15 @@ const JSON_LD = {
   '@graph': [
     {
       '@type': 'WebSite',
-      name: '@design.system.design/landing',
-      url: 'https://hieudoanm.github.io/@design.system.design/landing/',
+      name: 'design.system.design',
+      url: 'https://hieudoanm.github.io/design.system.design/',
       description: SITE_DESCRIPTION,
     },
     {
       '@type': 'CollectionPage',
       name: 'Design system. System design.',
       description: SITE_DESCRIPTION,
-      url: 'https://hieudoanm.github.io/@design.system.design/landing/',
+      url: 'https://hieudoanm.github.io/design.system.design/',
     },
   ],
 };
@@ -133,7 +131,7 @@ const RootLayout: FC<{ children: React.ReactNode }> = ({ children }) => {
           </main>
           <footer className='border-ink/15 text-mute mx-auto max-w-6xl border-t px-5 py-8 text-sm'>
             <div className='flex flex-wrap items-center justify-between gap-4'>
-              <p>&copy; {new Date().getFullYear()} @design.system.design/landing.</p>
+              <p>&copy; {new Date().getFullYear()} design.system.design.</p>
               <ThemeToggle />
             </div>
           </footer>

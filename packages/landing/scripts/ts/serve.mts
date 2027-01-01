@@ -2,11 +2,11 @@
  * Serves the static export in `out/` — the site is a folder of files, so a
  * plain file server is all it needs.
  *
- *   pnpm build && pnpm start        # http://localhost:3000/@design.system.design/landing
+ *   pnpm build && pnpm start        # http://localhost:3000/design.system.design
  *
  * The export is mounted under the same base path GitHub Pages uses, so the
  * local preview matches production. Clean URLs are supported too:
- * /@design.system.design/landing/design-system/components serves
+ * /design.system.design/design-system/components serves
  * out/design-system/components.html.
  */
 import { createReadStream, existsSync, statSync } from 'node:fs';

@@ -78,8 +78,8 @@ describe('Navbar', () => {
   });
 
   it('strips the base path before it looks at the route', () => {
-    basePathRef.current = '/@design.system.design/landing';
-    pathnameRef.current = '/@design.system.design/landing/system-design';
+    basePathRef.current = '/design.system.design';
+    pathnameRef.current = '/design.system.design/system-design';
     render(<Navbar />);
     expect(screen.getByLabelText('System Design')).toHaveAttribute('aria-current', 'page');
     expect(pillClass()).toContain('pill-system-design');

@@ -67,11 +67,11 @@ test('the navbar walks from the landing page to both chapters', async ({ page })
   // trailingSlash: true makes next/link append a trailing slash to every href.
   await expect(page.locator('main a[href$="/design-system/"]')).toHaveAttribute(
     'href',
-    '/@design.system.design/landing/design-system/',
+    '/design.system.design/design-system/',
   );
   await expect(page.locator('main a[href$="/system-design/"]')).toHaveAttribute(
     'href',
-    '/@design.system.design/landing/system-design/',
+    '/design.system.design/system-design/',
   );
 
   // The home button is the lit one.
@@ -141,12 +141,12 @@ test('the navbar walks from the landing page to both chapters', async ({ page })
 test('a topic page declares its canonical url and offers a skip link', async ({ page }) => {
   // The baseURL has no trailing slash, so a relative goto loses the base
   // path — spell the full path out instead.
-  await page.goto('/@design.system.design/landing/design-system/colors');
+  await page.goto('/design.system.design/design-system/colors');
 
   // The canonical carries the base path, like every other URL on the site.
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     'href',
-    'https://hieudoanm.github.io/@design.system.design/landing/design-system/colors',
+    'https://hieudoanm.github.io/design.system.design/design-system/colors',
   );
 
   // The skip link is visually hidden until it receives focus.

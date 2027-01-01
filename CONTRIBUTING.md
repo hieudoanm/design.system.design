@@ -1,13 +1,13 @@
-# Contributing to @design.system.design/landing
+# Contributing to design.system.design
 
-Thanks for contributing to `@design.system.design/landing`, a static Next.js
-site that pairs a design-system guide with system-design interview problems.
+Thanks for contributing to `design.system.design`, a static Next.js site that
+pairs a design-system guide with system-design interview problems.
 
 ## Setup
 
 ```bash
-git clone https://github.com/hieudoanm/@design.system.design/landing.git
-cd @design.system.design/landing
+git clone https://github.com/hieudoanm/design.system.design.git
+cd design.system.design
 pnpm install
 ```
 
@@ -29,8 +29,8 @@ pnpm build       # lint + format check, then prerender all routes into out/
 
 ## Adding content
 
-- Content lives in TypeScript modules under `packages/landing/src/content/` — a
-  new chapter or problem is one module, one array entry, and one sitemap line.
+- Content lives in TypeScript modules under `packages/landing/src/content/` — a new
+  chapter or problem is one module, one array entry, and one sitemap line.
 - A chapter with drawings is a folder: `index.ts` for prose, `svg/*.svg` for
   drawings, `svg-generated.ts` generated via `node scripts/ts/generate-svg.mts`.
 - Keep prose in bullet points where the surrounding content does.

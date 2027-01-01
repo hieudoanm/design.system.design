@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ORIGIN = process.env.ORIGIN ?? 'https://hieudoanm.github.io';
-const BASE_PATH = process.env.BASE_PATH ?? '/@design.system.design/landing';
+const BASE_PATH = process.env.BASE_PATH ?? '/design.system.design';
 const OUT_DIR = 'out';
 const OUTPUT = path.join(OUT_DIR, 'sitemap.xml');
 

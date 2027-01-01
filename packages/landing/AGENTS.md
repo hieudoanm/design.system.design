@@ -1,9 +1,9 @@
 # AGENTS.md — packages/landing
 
-Next.js 16 (App Router) static-export site for @design.system.design/landing —
+Next.js 16 (App Router) static-export site for design.system.design —
 Design System + System Design subjects with Exhibit demos. Deployed to
-GitHub Pages at `https://hieudoanm.github.io/@design.system.design/landing/`
-(project site — `basePath: "/@design.system.design/landing"` from `site.config.json`).
+GitHub Pages at `https://hieudoanm.github.io/design.system.design/`
+(project site — `basePath: "/design.system.design"` from `site.config.json`).
 
 ## Commands
 

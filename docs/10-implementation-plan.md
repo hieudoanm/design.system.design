@@ -7,6 +7,6 @@ Delivered:
 3. **System-design content** — framework + 24 problems.
 4. **Interactive layer** — subject toggle, Exhibit demos, diagrams, QA.
 5. **MCP** — `pnpm mcp` content tools.
-6. **Deploy** — GitHub Pages at `/@design.system.design/landing`.
+6. **Deploy** — GitHub Pages at `/design.system.design`.
 
 Future candidates: search UI, more exhibit demos, printable/PDF export.

@@ -1,6 +1,6 @@
 /* TEAM */
-  Site: @design.system.design/landing
-  Contact: https://github.com/hieudoanm/@design.system.design/landing
+  Site: design.system.design
+  Contact: https://github.com/hieudoanm/design.system.design
   Standards: HTML5, CSS3, Next.js, Tailwind CSS
   Components: No trackers, no third-party cookies, no analytics.
   Software: Next.js, React, TypeScript, Tailwind CSS

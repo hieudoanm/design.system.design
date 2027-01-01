@@ -25,23 +25,15 @@ pnpm test:coverage  # one run, then the coverage report and the thresholds
 - A test file is named after the file it covers.
 - `Rich.tsx` is tested by `src/components/atoms/__tests__/Rich.test.tsx`.
 - Three things need care:
-  - **Mock `next/navigation`.** `usePathname()` needs a router, and `notFound()`
-    has to throw so the test can assert on it:
-    `vi.mock('next/navigation', () => ({ notFound: () => { throw new Error('NEXT_NOT_FOUND'); } }))`.
-  - **Async server components are called, not rendered.**
-    `await Page({ params })` returns the element tree, which is then handed to
-    `render()`. The `NextPage` type is a union, so cast it to a plain function
-    first.
-  - **The root layout renders `<html>`.** Rendering it into a `<div>` trips
-    React's DOM nesting check, so `layout.tsx` is tested with
-    `renderToStaticMarkup` from `react-dom/server`.
+  - **Mock `next/navigation`.** `usePathname()` needs a router, and `notFound()` has to throw so the test can assert on it: `vi.mock('next/navigation', () => ({ notFound: () => { throw new Error('NEXT_NOT_FOUND'); } }))`.
+  - **Async server components are called, not rendered.** `await Page({ params })` returns the element tree, which is then handed to `render()`. The `NextPage` type is a union, so cast it to a plain function first.
+  - **The root layout renders `<html>`.** Rendering it into a `<div>` trips React's DOM nesting check, so `layout.tsx` is tested with `renderToStaticMarkup` from `react-dom/server`.
 
 ## Browser tests
 
 - Playwright drives a real Chromium against the exported site.
 - `e2e/navigation.spec.ts` walks the whole site.
-- It starts at the landing page, then the design system chapter, then the system
-  design problems.
+- It starts at the landing page, then the design system chapter, then the system design problems.
 - Both chapters are opened from the navbar.
 - The pill animation is checked at every step.
 
@@ -59,11 +51,10 @@ pnpm e2e:video   # the same, then turn the recordings into MP4s
 
 - The converter runs after the tests.
 - It reads the WebM out of `test-results/`.
-- It uses the ffmpeg build from `ffmpeg-static`, because the one bundled with
-  Playwright cannot encode H.264.
+- It uses the ffmpeg build from `ffmpeg-static`, because the one bundled with Playwright cannot encode H.264.
 - Set `FFMPEG_BIN` to use a different binary.
 - The spec reads the expected content from `src/content`.
 - It checks that the pages render the content the data says they should.
 - It stays valid when a chapter is renamed.
 - Every `href` in the DOM carries the base path.
-- So it is `/@design.system.design/landing/design-system`, not `/design-system`.
+- So it is `/design.system.design/design-system`, not `/design-system`.

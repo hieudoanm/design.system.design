@@ -1,11 +1,11 @@
-# @design.system.design/landing
+# design.system.design
 
-Static site for [@design.system.design/landing](https://hieudoanm.github.io/@design.system.design/landing/) —
+Static site for [design.system.design](https://hieudoanm.github.io/design.system.design/) —
 two subjects sharing a word: **Design System** (how to build one) and
 **System Design** (interview problems), plus interactive Exhibit demos.
 
 Next.js 16 App Router, static export (`output: "export"`), Tailwind CSS v4 +
-DaisyUI 5, deployed to GitHub Pages under `/@design.system.design/landing/`.
+DaisyUI 5, deployed to GitHub Pages under `/design.system.design/`.
 
 ## Commands
 

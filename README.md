@@ -1,6 +1,6 @@
-# @design.system.design/landing
+# design.system.design
 
-[![CI](https://github.com/hieudoanm/@design.system.design/landing/actions/workflows/ci.yaml/badge.svg?branch=master)](https://github.com/hieudoanm/@design.system.design/landing/actions/workflows/ci.yaml?branch=master)
+[![CI](https://github.com/hieudoanm/design.system.design/actions/workflows/ci.yaml/badge.svg?branch=master)](https://github.com/hieudoanm/design.system.design/actions/workflows/ci.yaml?branch=master)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Topics: `design-system`, `system-design`, `interview-prep`, `nextjs`,
@@ -9,7 +9,7 @@ Topics: `design-system`, `system-design`, `interview-prep`, `nextjs`,
 **Two subjects that share a word, in one site — how to build a design system,
 and how to answer system design interview questions.**
 
-`@design.system.design/landing` is a small, fast, static reference that puts two
+`design.system.design` is a small, fast, static reference that puts two
 unrelated disciplines side by side. The left half explains **design systems**:
 what they are, how to structure them with atomic design, how to theme them, how
 to type and chart them, and how to keep them from rotting. The right half
@@ -17,7 +17,7 @@ explains **system design**: classic interview problems broken down into
 requirements, estimates, an architecture diagram, the design decisions, and the
 follow-up questions with answers.
 
-![@design.system.design/landing — design systems and system design, side by side](assets/branding/png/og.png)
+![design.system.design — design systems and system design, side by side](assets/branding/png/og.png)
 
 ## The Problem
 
@@ -43,8 +43,8 @@ end.
 
 ## The Solution
 
-`@design.system.design/landing` provides one focused, static reading experience:
-a **design system guide** and a **system design problem set**, reachable from a
+`design.system.design` provides one focused, static reading experience: a
+**design system guide** and a **system design problem set**, reachable from a
 single landing page and signposted by a floating three-button toggle that slides
 a highlight across itself as you move between them.
 
@@ -201,9 +201,9 @@ so you can reveal answers one at a time.
 ## See It in Action
 
 Live at
-**[@design.system.design/landing](https://hieudoanm.github.io/@design.system.design/landing)**.
+**[design.system.design](https://hieudoanm.github.io/design.system.design)**.
 
-![@design.system.design/landing navigation](assets/navigation.gif)
+![design.system.design navigation](assets/navigation.gif)
 
 Start at the landing page, then use the toggle:
 
@@ -259,11 +259,10 @@ Pushing to `master` runs
 dependencies, lints, type-checks, builds the static export and publishes `out/`
 to GitHub Pages. Pull requests run the same build but never deploy.
 
-The site lives at
-**<https://hieudoanm.github.io/@design.system.design/landing>** because the
-repository is a GitHub Pages _project_ site. `site.config.json` holds that path,
-and it is injected into the build as the Next.js `basePath` — so every asset URL
-carries the `/@design.system.design/landing` prefix. Point `origin` at a custom
+The site lives at **<https://hieudoanm.github.io/design.system.design>** because
+the repository is a GitHub Pages _project_ site. `site.config.json` holds that
+path, and it is injected into the build as the Next.js `basePath` — so every
+asset URL carries the `/design.system.design` prefix. Point `origin` at a custom
 domain and blank `basePath` in that file to move the site to a domain root.
 
 ## Use Cases
@@ -323,8 +322,8 @@ open an issue or a pull request in this repository.
 - [CONTRIBUTING.md](CONTRIBUTING.md) — contribution workflow and conventions
 - [Code of Conduct](.github/CODE_OF_CONDUCT.md) — the standards this project
   expects
-- [Issue tracker](https://github.com/hieudoanm/@design.system.design/landing/issues)
-  — bugs, corrections and proposals
+- [Issue tracker](https://github.com/hieudoanm/design.system.design/issues) —
+  bugs, corrections and proposals
 
 Adding a system design problem or a design system chapter is a deliberately
 small job: one file under `src/content/`, one entry in the matching `index.ts`,
@@ -334,8 +333,8 @@ one line in `public/sitemap.xml`.
 
 **[Get Started](#get-started)** — clone it, run `pnpm dev`, and read one subject
 end to end. Or open
-[@design.system.design/landing](https://hieudoanm.github.io/@design.system.design/landing)
-right now.
+[design.system.design](https://hieudoanm.github.io/design.system.design) right
+now.
 
 ## License
 

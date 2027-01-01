@@ -30,4 +30,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://hieudoanm.github.io/@design.system.design/landing/sitemap.xml
+Sitemap: https://hieudoanm.github.io/design.system.design/sitemap.xml

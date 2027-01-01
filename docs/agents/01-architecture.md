@@ -7,8 +7,7 @@
 ## What this is
 
 - A static Next.js site with two independent subjects that share a word:
-  - **Design System** — how to build a design system (atomic design, tokens,
-    typography, charts, accessibility, responsive design).
+  - **Design System** — how to build a design system (atomic design, tokens, typography, charts, accessibility, responsive design).
   - **System Design** — system design interview problems.
 - `src/components/organisms/Navbar.tsx` owns all navigation state.
 - The landing page and the Q&A list animate with `motion/react`.
@@ -32,10 +31,9 @@
 - `next.config.ts` sets `reactStrictMode` and `output: 'export'`.
 - It reads `basePath` from `site.config.json`.
 - The build writes a plain static site to `out/`.
-- The site is served from `hieudoanm.github.io/@design.system.design/landing`.
+- The site is served from `hieudoanm.github.io/design.system.design`.
 - `next start` does not work with an export.
-- `pnpm start` serves `out/` with `scripts/ts/serve.mts`, under the same base
-  path.
+- `pnpm start` serves `out/` with `scripts/ts/serve.mts`, under the same base path.
 - Every page is prerendered either way.
 - There is no backend, no database and no client data fetching.
 - Do not add any without a very good reason.
@@ -111,12 +109,9 @@ public/
 - `molecules` compose a few atoms into one job.
 - `organisms` are recognisable interface regions.
 - `templates/` holds shared layout structures (reusable, no route, no metadata).
-  - `TopicTemplate.tsx` renders a single topic page (both design-system and
-    system-design use it).
-  - `TopicsTemplate.tsx` renders grouped index pages (used by `/design-system`
-    and `/system-design`).
-- Both slug routes are route pages (`NextPage` + `metadata`) that normalize
-  their content and pass it to templates.
+  - `TopicTemplate.tsx` renders a single topic page (both design-system and system-design use it).
+  - `TopicsTemplate.tsx` renders grouped index pages (used by `/design-system` and `/system-design`).
+- Both slug routes are route pages (`NextPage` + `metadata`) that normalize their content and pass it to templates.
 
 ## Routes
 
@@ -134,26 +129,18 @@ public/
 
 - To add a topic or a problem:
   - Add it to the array in the matching `index.ts`.
-  - The page appears with no other change; `sitemap.xml` is generated from
-    `out/` on every build.
-- The atomic design levels (tokens, atoms, molecules, organisms, templates,
-  pages) are sections of the `atomic-design` topic.
+  - The page appears with no other change; `sitemap.xml` is generated from `out/` on every build.
+- The atomic design levels (tokens, atoms, molecules, organisms, templates, pages) are sections of the `atomic-design` topic.
 - They are not routes of their own.
 
 ## Templates
 
 - `TopicTemplate` renders one topic page.
-- Both `[slug]` routes normalize their content into `TopicPageData` and render
-  it.
+- Both `[slug]` routes normalize their content into `TopicPageData` and render it.
 - The page owns metadata, prev/next and the category label.
-- The template owns the header, sidebar TOC, sections, footer and block
-  rendering.
-- `TopicSectionData` requires `blocks`; the template never knows which subject
-  it is rendering.
-- `theme` switches accent colours: `system-design` is cobalt, `design-system` is
-  marker.
-- `TopicsTemplate` renders a grouped index page for `/design-system` and
-  `/system-design`.
+- The template owns the header, sidebar TOC, sections, footer and block rendering.
+- `TopicSectionData` requires `blocks`; the template never knows which subject it is rendering.
+- `theme` switches accent colours: `system-design` is cobalt, `design-system` is marker.
+- `TopicsTemplate` renders a grouped index page for `/design-system` and `/system-design`.
 - Keep both templates server components.
-- The only client parts are the navbar, the landing page, `ThemeToggle`, `Qa`
-  and `AnimatedCard`.
+- The only client parts are the navbar, the landing page, `ThemeToggle`, `Qa` and `AnimatedCard`.

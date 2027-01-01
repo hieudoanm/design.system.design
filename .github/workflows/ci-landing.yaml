@@ -48,7 +48,7 @@ jobs:
       - name: Typecheck
         run: pnpm typecheck
       - name: Lint
-        run: pnpm --filter @design.system.design/landing lint
+        run: pnpm --filter design.system.design lint
       # Unit tests. Coverage is skipped in CI: the vendored Exhibit apps under
       # src/exhibit are untested by design and would sink the global threshold.
       # Browser tests: the exported site, driven with Playwright.
@@ -61,7 +61,7 @@ jobs:
       # `pnpm build` runs `prebuild` first: eslint, then prettier --check.
       # `next build` writes the static export to out/.
       - name: Test landing with coverage
-        run: pnpm --filter @design.system.design/landing test:coverage
+        run: pnpm --filter design.system.design test:coverage
       - name: Build
         run: pnpm build
       - name: Upload Pages Artifact

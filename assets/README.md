@@ -1,6 +1,6 @@
 # assets/
 
-Branding sources for @design.system.design/landing.
+Branding sources for design.system.design.
 
 ## Layout
 
@@ -16,10 +16,10 @@ assets/
 
 ## Brand mark
 
-The logo/favicon glyph is the @design.system.design/landing mark. When the mark
-changes, source the glyph from a **`react-icons/pi` (Phosphor) icon SVG** — the
-same icon set the landing page uses — not a hand-drawn path. Keep the brand's
-background colour and stroke styling; regenerate PNGs afterwards.
+The logo/favicon glyph is the design.system.design mark. When the mark changes, source the
+glyph from a **`react-icons/pi` (Phosphor) icon SVG** — the same icon set the
+landing page uses — not a hand-drawn path. Keep the brand's background colour
+and stroke styling; regenerate PNGs afterwards.
 
 ## Regenerate
 
